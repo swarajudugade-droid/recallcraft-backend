@@ -11,7 +11,14 @@ load_dotenv()
 BASE = Path(__file__).parent
 DATA = BASE / "data" / "textbook_chunks.jsonl"
 app = FastAPI(title="RecallCraft Retrieval-Augmented Textbook Tutor", version="0.2.0")
-origins = [x.strip() for x in os.getenv("ALLOWED_ORIGINS", "http://localhost:8001,http://127.0.0.1:8001").split(",") if x.strip()]
+origins = [
+    x.strip()
+    for x in os.getenv(
+        "ALLOWED_ORIGINS",
+        "https://swarajudugade-droid.github.io,http://localhost:8001,http://127.0.0.1:8001"
+    ).split(",")
+    if x.strip()
+]
 app.add_middleware(CORSMiddleware, allow_origins=origins, allow_credentials=False, allow_methods=["GET","POST"], allow_headers=["*"])
 
 with DATA.open(encoding="utf-8") as f:
