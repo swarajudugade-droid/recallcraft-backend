@@ -1,0 +1,224 @@
+{
+  "standard": "10",
+  "board": "Maharashtra State Board SSC",
+  "medium": "English",
+  "source_files": [
+    {
+      "file": "Maths-I.pdf",
+      "book_title": "Mathematics Part I",
+      "pdf_pages": 188,
+      "extracted_characters": 355360,
+      "chunks": 371,
+      "chapter_ranges": [
+        {
+          "start_printed_page": 1,
+          "end_printed_page": 29,
+          "chapter": "Chapter 1 — Linear Equations in Two Variables"
+        },
+        {
+          "start_printed_page": 30,
+          "end_printed_page": 54,
+          "chapter": "Chapter 2 — Quadratic Equations"
+        },
+        {
+          "start_printed_page": 55,
+          "end_printed_page": 80,
+          "chapter": "Chapter 3 — Arithmetic Progression"
+        },
+        {
+          "start_printed_page": 81,
+          "end_printed_page": 112,
+          "chapter": "Chapter 4 — Financial Planning"
+        },
+        {
+          "start_printed_page": 113,
+          "end_printed_page": 128,
+          "chapter": "Chapter 5 — Probability"
+        },
+        {
+          "start_printed_page": 129,
+          "end_printed_page": 168,
+          "chapter": "Chapter 6 — Statistics"
+        },
+        {
+          "start_printed_page": 169,
+          "end_printed_page": 176,
+          "chapter": "Answers"
+        }
+      ]
+    },
+    {
+      "file": "Maths-II.pdf",
+      "book_title": "Mathematics Part II",
+      "pdf_pages": 180,
+      "extracted_characters": 376522,
+      "chunks": 370,
+      "chapter_ranges": [
+        {
+          "start_printed_page": 1,
+          "end_printed_page": 29,
+          "chapter": "Chapter 1 — Similarity"
+        },
+        {
+          "start_printed_page": 30,
+          "end_printed_page": 46,
+          "chapter": "Chapter 2 — Pythagoras Theorem"
+        },
+        {
+          "start_printed_page": 47,
+          "end_printed_page": 90,
+          "chapter": "Chapter 3 — Circle"
+        },
+        {
+          "start_printed_page": 91,
+          "end_printed_page": 99,
+          "chapter": "Chapter 4 — Geometric Constructions"
+        },
+        {
+          "start_printed_page": 100,
+          "end_printed_page": 123,
+          "chapter": "Chapter 5 — Co-ordinate Geometry"
+        },
+        {
+          "start_printed_page": 124,
+          "end_printed_page": 139,
+          "chapter": "Chapter 6 — Trigonometry"
+        },
+        {
+          "start_printed_page": 140,
+          "end_printed_page": 163,
+          "chapter": "Chapter 7 — Mensuration"
+        },
+        {
+          "start_printed_page": 164,
+          "end_printed_page": 168,
+          "chapter": "Answers"
+        }
+      ]
+    },
+    {
+      "file": "Science and Technology -I.pdf",
+      "book_title": "Science and Technology - I",
+      "pdf_pages": 156,
+      "extracted_characters": 476970,
+      "chunks": 458,
+      "chapter_ranges": [
+        {
+          "start_printed_page": 1,
+          "end_printed_page": 15,
+          "chapter": "Chapter 1 — Gravitation"
+        },
+        {
+          "start_printed_page": 16,
+          "end_printed_page": 29,
+          "chapter": "Chapter 2 — Periodic Classification of Elements"
+        },
+        {
+          "start_printed_page": 30,
+          "end_printed_page": 46,
+          "chapter": "Chapter 3 — Chemical Reactions and Equations"
+        },
+        {
+          "start_printed_page": 47,
+          "end_printed_page": 61,
+          "chapter": "Chapter 4 — Effects of Electric Current"
+        },
+        {
+          "start_printed_page": 62,
+          "end_printed_page": 72,
+          "chapter": "Chapter 5 — Heat"
+        },
+        {
+          "start_printed_page": 73,
+          "end_printed_page": 79,
+          "chapter": "Chapter 6 — Refraction of Light"
+        },
+        {
+          "start_printed_page": 80,
+          "end_printed_page": 92,
+          "chapter": "Chapter 7 — Lenses"
+        },
+        {
+          "start_printed_page": 93,
+          "end_printed_page": 109,
+          "chapter": "Chapter 8 — Metallurgy"
+        },
+        {
+          "start_printed_page": 110,
+          "end_printed_page": 134,
+          "chapter": "Chapter 9 — Carbon Compounds"
+        },
+        {
+          "start_printed_page": 135,
+          "end_printed_page": 145,
+          "chapter": "Chapter 10 — Space Missions"
+        }
+      ]
+    },
+    {
+      "file": "Science and Technology -II.pdf",
+      "book_title": "Science and Technology - II",
+      "pdf_pages": 132,
+      "extracted_characters": 362784,
+      "chunks": 352,
+      "chapter_ranges": [
+        {
+          "start_printed_page": 1,
+          "end_printed_page": 11,
+          "chapter": "Chapter 1 — Heredity and Evolution"
+        },
+        {
+          "start_printed_page": 12,
+          "end_printed_page": 21,
+          "chapter": "Chapter 2 — Life Processes in Living Organisms Part 1"
+        },
+        {
+          "start_printed_page": 22,
+          "end_printed_page": 35,
+          "chapter": "Chapter 3 — Life Processes in Living Organisms Part 2"
+        },
+        {
+          "start_printed_page": 36,
+          "end_printed_page": 46,
+          "chapter": "Chapter 4 — Environmental Management"
+        },
+        {
+          "start_printed_page": 47,
+          "end_printed_page": 60,
+          "chapter": "Chapter 5 — Towards Green Energy"
+        },
+        {
+          "start_printed_page": 61,
+          "end_printed_page": 76,
+          "chapter": "Chapter 6 — Animal Classification"
+        },
+        {
+          "start_printed_page": 77,
+          "end_printed_page": 87,
+          "chapter": "Chapter 7 — Introduction to Microbiology"
+        },
+        {
+          "start_printed_page": 88,
+          "end_printed_page": 100,
+          "chapter": "Chapter 8 — Cell Biology and Biotechnology"
+        },
+        {
+          "start_printed_page": 101,
+          "end_printed_page": 108,
+          "chapter": "Chapter 9 — Social Health"
+        },
+        {
+          "start_printed_page": 109,
+          "end_printed_page": 120,
+          "chapter": "Chapter 10 — Disaster Management"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Text extracted from the four supplied PDFs.",
+    "PDF viewer page and estimated printed page are stored separately.",
+    "For content pages, printed page is estimated as PDF viewer page minus 10 based on visible numbering; verify visually before formal citation.",
+    "Figures, equations rendered as images, and layout may not be fully represented. OCR was attempted only on textless content pages where possible."
+  ]
+}
